@@ -1,0 +1,369 @@
+{
+	"nav.roadmap": "Roadmap",
+	"nav.changelog": "Changelog",
+	"nav.wiki": "Wiki",
+	"meta.home.title": "Utily – un menu pour tout dans Minecraft",
+	"meta.home.desc": "Utily est un mod Fabric côté client : un gestionnaire de mods qui active et désactive les mods en direct, un éditeur de HUD, des thèmes, un champ de vision stable, un index de tous les objets et tes propres trackers de HUD, dans un seul menu.",
+	"meta.roadmap.title": "Roadmap – Utily",
+	"meta.roadmap.desc": "Ce qu’Utily sait déjà faire et ce qui arrive ensuite : la 1.0.0 est sortie, la 1.1.0 apporte des workshops, CurseForge, une nouvelle interface pour la Sandbox et plus encore.",
+	"meta.changelog.title": "Changelog – Utily",
+	"meta.changelog.desc": "Chaque version d’Utily avec ses notes, sa description détaillée et toutes les modifications qui y ont mené.",
+	"hero.title": "Un menu pour *tout* dans Minecraft.",
+	"hero.soonNote": "La page Modrinth arrive bientôt.",
+	"hero.downloads": "{n} téléchargements",
+	"hero.out": "Disponible",
+	"areas.more": "Détails",
+	"next.title": "Arrive avec la 1.1.0",
+	"latest.title": "Dernière version",
+	"latest.all": "Toutes les versions",
+	"know.title": "Bon à savoir",
+	"roadmap.title": "Roadmap",
+	"roadmap.text": "Ce qu’Utily sait déjà faire et ce qui arrive ensuite. Ouvre une carte pour voir les détails.",
+	"roadmap.updated": "Mis à jour le {date}",
+	"roadmap.change": "Les plans peuvent encore changer.",
+	"roadmap.back": "Roadmap",
+	"roadmap.planned": "Ce qui est prévu",
+	"roadmap.included": "Ce qui est inclus",
+	"roadmap.buildsOn": "Repose sur",
+	"roadmap.related": "Aussi dans la {version}",
+	"roadmap.releaseNotes": "Notes de version de la {version}",
+	"roadmap.area": "Domaine",
+	"roadmap.version": "Version",
+	"roadmap.status": "Statut",
+	"status.released": "Disponible",
+	"status.progress": "En cours",
+	"status.planned": "Prévu",
+	"changelog.title": "Changelog",
+	"changelog.text": "Chaque version d’Utily : les notes courtes, la description détaillée et chaque modification qui y a mené. Les mêmes notes qu’Utily affiche en jeu.",
+	"changelog.latest": "Dernière",
+	"changelog.prerelease": "Préversion",
+	"changelog.stable": "Stable",
+	"changelog.published": "Publiée le {date}",
+	"changelog.open": "Details & history",
+	"changelog.back": "Changelog",
+	"changelog.history": "Historique",
+	"changelog.changes": "{n} modifications",
+	"changelog.source": "Source sur GitHub",
+	"changelog.loading": "Chargement des notes de version…",
+	"changelog.missing": "Cette version n’a pas encore de notes de version.",
+	"changelog.failed": "Impossible de charger les notes de version. Réessaie plus tard ou lis-les sur GitHub.",
+	"changelog.live": "Mis à jour depuis GitHub",
+	"kind.new": "Nouveau",
+	"kind.change": "Modifié",
+	"kind.fix": "Correctif",
+	"kind.api": "API",
+	"kind.docs": "Doc",
+	"meta.wiki.title": "Wiki et doc de l’API – Utily",
+	"wiki.title": "Wiki",
+	"wiki.search": "Rechercher dans la doc",
+	"wiki.noResults": "Aucune page trouvée.",
+	"wiki.onPage": "Sur cette page",
+	"wiki.pages": "Pages",
+	"wiki.source": "Source sur GitHub",
+	"wiki.forAi": "Pour les outils d’IA",
+	"wiki.copy": "Copier",
+	"wiki.copied": "Copié",
+	"wiki.prev": "Précédent",
+	"wiki.next": "Suivant",
+	"wiki.top": "Retour en haut",
+	"home.wiki.open": "Ouvrir le wiki",
+	"details.title": "Details & history",
+	"details.released": "Publiée le {date}",
+	"details.section": "Description détaillée",
+	"details.sectionDesc": "Tout ce que contient cette version, expliqué en détail.",
+	"details.noDetails": "Cette version n’a pas de description détaillée ; voici les notes courtes.",
+	"details.historyDesc": "{n} modifications avant d’arriver à cette version ; l’historique affiche les plus récentes en premier.",
+	"details.newest": "Modification la plus récente",
+	"details.first": "Première modification",
+	"details.fact.version": "Version",
+	"details.fact.published": "Publiée",
+	"details.fact.changes": "Modifications",
+	"details.fact.span": "Période",
+	"details.fact.commits": "Commits",
+	"details.untitled": "Modification sans titre",
+	"details.commit": "Commit {commit}",
+	"details.position": "{n} sur {total}",
+	"details.noText": "Aucune description.",
+	"details.older": "Plus ancienne",
+	"details.newer": "Plus récente",
+	"details.overview": "Aperçu",
+	"details.search": "Rechercher dans l’historique",
+	"details.noMatch": "Aucune modification ne correspond à ta recherche.",
+	"details.noHistory": "Cette version n’a pas d’historique.",
+	"details.noDate": "Sans date",
+	"mc.utily": "Un menu pour tout dans Minecraft : mods, HUD, thèmes et plus encore.",
+	"mc.moreUtily": "En savoir plus sur Utily",
+	"utily.text": "Utily donne à Minecraft son propre menu, avec un gestionnaire de mods, un éditeur de HUD, des thèmes et des outils pour tous les jours. Une touche suffit pour l’ouvrir.",
+	"utily.banner.alt": "Utily : menu, gestionnaire de mods, HUD et thèmes",
+	"utily.inside": "Ce qu’il y a dedans",
+	"utily.insideText": "{n} domaines dans un seul menu. Chacun a sa propre page.",
+	"utily.coming": "Arrive avec la {version}",
+	"utily.next.workshops": "Des workshops pour les packs de ressources et les mondes",
+	"utily.next.curseforge": "CurseForge à côté de Modrinth",
+	"utily.next.workshop": "Utily Workshop pour les thèmes et les packs Sandbox",
+	"utily.next.sandbox": "Une nouvelle interface pour la Sandbox",
+	"utily.fullRoadmap": "Toute la roadmap",
+	"utily.details": "Détails",
+	"utily.know.req": "Fabric Loader 0.17+, Fabric API, Java 21 ou 25. Mod Menu est facultatif.",
+	"utily.know.net": "Télécharge uniquement depuis Modrinth et GitHub. Rien de personnel n’est envoyé.",
+	"utily.know.license": "PolyForm Strict 1.0.0 : gratuit pour un usage non commercial.",
+	"know.req.short": "Prérequis",
+	"know.net.short": "Internet",
+	"know.license.short": "Licence",
+	"foot.downloadUtily": "Télécharger Utily",
+	"foot.utilyLicense": "Licence d’Utily",
+	"roadmap.v.1.0.0.title": "La première version stable",
+	"roadmap.g.core.title": "Tout ce qu’il y a dans la 1.0.0",
+	"roadmap.i.menu.title": "Un seul menu",
+	"roadmap.i.menu.summary": "Barre latérale, pages, recherche et sa propre police.",
+	"roadmap.i.menu.points": [
+		"Une **barre latérale** avec toutes les pages, le contenu au milieu et les détails à droite.",
+		"Utily affiche son texte avec **sa propre police**, pour qu’il ait le même rendu avec n’importe quel pack de ressources.",
+		"Un **champ de recherche** trouve les pages, les éléments du HUD, les thèmes et les touches. D’autres mods peuvent ajouter leurs propres résultats.",
+		"Ouvre-le avec le **bouton Utily** sur l’écran titre ou dans le menu pause, ou avec une touche. Il revient exactement à l’endroit que tu avais quitté.",
+		"Les **paramètres** commencent par une tuile par domaine et ouvrent chaque domaine comme une page avec des catégories repliables."
+	],
+	"roadmap.i.menu.tags": [
+		"Une touche"
+	],
+	"roadmap.i.mods.title": "Gestionnaire de mods",
+	"roadmap.i.mods.summary": "Cherche, installe, mets à jour et active tes mods, souvent en direct.",
+	"roadmap.i.mods.points": [
+		"**Cherche, installe et mets à jour** des mods, packs de ressources, shaders, packs de données et modpacks depuis Modrinth, avec images, versions et les changements de chaque version.",
+		"**Active et désactive des mods**, beaucoup d’entre eux **en direct, sans redémarrer**. Le moteur live d’Utily ajoute même des mods qui utilisent des mixins pendant que le jeu tourne.",
+		"Les mods qui ajoutent des blocs ou des objets, enregistrent leurs propres touches, changent les règles d’accès du jeu ou apportent leurs propres bibliothèques attendent le prochain démarrage ; Utily te dit pourquoi.",
+		"Les détails d’un mod ont les pages **About**, **Info** et **Versions**. Les catégories Modrinth s’affichent comme des tags pour filtrer.",
+		"Les **paramètres des autres mods** (Cloth Config, YACL et d’autres) s’ouvrent comme une page dans Utily, triés en catégories. Ils passent par **Mod Menu**, qui doit donc être installé.",
+		"Les parties d’un mod sont listées sous leur mod ; les mods système (Minecraft, Fabric Loader, Fabric API) ne peuvent pas être désactivés par erreur."
+	],
+	"roadmap.i.mods.tags": [
+		"Modrinth",
+		"Live"
+	],
+	"roadmap.i.profiles.title": "Profils et modpacks",
+	"roadmap.i.profiles.summary": "Des ensembles de mods avec une touche, des modpacks de Modrinth.",
+	"roadmap.i.profiles.points": [
+		"Un **profil** est un ensemble de mods enregistré, avec les paramètres d’Utily si tu veux. En charger un active ou désactive les mods en direct quand c’est possible.",
+		"Chaque profil peut avoir **sa propre touche**.",
+		"Les **modpacks Modrinth** s’installent comme un profil. Les mods que tu as déjà sont réutilisés."
+	],
+	"roadmap.i.hud.title": "Éditeur de HUD",
+	"roadmap.i.hud.summary": "Place et personnalise les éléments du HUD, et affiche-les aux bons endroits.",
+	"roadmap.i.hud.points": [
+		"**Place chaque élément du HUD** en le faisant glisser : une grille de 2 à 32 pixels, aimantation aux autres éléments et au centre de l’écran, flèches du clavier pour un pixel à la fois.",
+		"Les éléments d’Utily et ceux des autres mods dans une seule liste, chacun avec un **aperçu**, sa position, son apparence et ses réglages.",
+		"**Affiche les éléments aux bons endroits** : dans le chat, par-dessus les inventaires et les conteneurs, ou dans d’autres menus.",
+		"Des **couleurs** du thème, des tags de couleur ou des couleurs fixes, du texte avec les tags de style MiniMessage.",
+		"Les **éléments d’inventaire** se placent juste à côté de ton inventaire ou du conteneur ouvert.",
+		"Des **boutons de commande** à côté des inventaires et des conteneurs : un clic envoie une commande, avec des variables comme `{player}` ou `{hand.id}`.",
+		"Un **fil de notifications** pour les messages d’Utily et des autres mods, placé et stylisé comme n’importe quel élément."
+	],
+	"roadmap.i.hud.tags": [
+		"Grille",
+		"Aimantation"
+	],
+	"roadmap.i.themes.title": "Thèmes et textes",
+	"roadmap.i.themes.summary": "Cinq thèmes, les tiens, et tous les textes du jeu.",
+	"roadmap.i.themes.points": [
+		"Cinq thèmes intégrés : **Ore**, **Dark / OLED**, **Light**, **High contrast** et **Classic** (la police de Minecraft avec une ombre).",
+		"Crée **tes propres thèmes** dans un éditeur en direct : chaque couleur, chaque espacement, la forme des coins, l’ombre du texte et la police.",
+		"Le **HUD peut avoir son propre thème**. Les thèmes s’exportent et s’importent sous forme de petits fichiers à partager avec tes amis.",
+		"**Modifie n’importe quel texte du jeu**, par langue : ceux d’Utily, de Minecraft et des autres mods."
+	],
+	"roadmap.i.themes.tags": [
+		"Éditeur live"
+	],
+	"roadmap.i.view.title": "Vue, FOV et touches",
+	"roadmap.i.view.summary": "Vue précise, champ de vision stable, blocage des entrées et toutes les touches.",
+	"roadmap.i.view.points": [
+		"**Un champ de vision qui ne bouge pas** : la vitesse, la lenteur, le sprint, le vol, l’eau et la lave ne le changent plus. La longue-vue, les mods de zoom et (si tu veux) l’arc zooment toujours.",
+		"**Direction du regard** : règle ta vue avec précision, enregistre des directions et charge-les avec une touche.",
+		"**Blocage des entrées** : désactive certaines entrées de la souris et du clavier en jeu, comme regarder autour de toi ou attaquer. Les menus restent utilisables.",
+		"**Toutes les touches au même endroit** : celles d’Utily, de Minecraft et des autres mods, avec Ctrl, Maj et Alt, et les conflits affichés. Les touches se déclenchent de façon fiable, même en sprintant ou accroupi."
+	],
+	"roadmap.i.view.tags": [
+		"Ctrl",
+		"Alt"
+	],
+	"roadmap.i.index.title": "Utily Index",
+	"roadmap.i.index.summary": "Chaque objet, bloc, effet et créature avec une image générée sur ton ordinateur.",
+	"roadmap.i.index.points": [
+		"Chaque **objet, bloc, effet de statut et créature** du jeu et de tes mods, avec les versions de Minecraft dans lesquelles chacun existe.",
+		"Les **images sont générées sur ton ordinateur** en arrière-plan et **suivent tes packs de ressources** : seul ce qui a vraiment changé est redessiné.",
+		"**Objets de serveur** : les objets avec leur propre modèle que tu vois sur un serveur sont gardés par serveur, avec une image, même quand le serveur change son pack pour une nouvelle saison.",
+		"Filtre par provenance, cherche avec `cmd:` et `model:`. Parcours et fouille tout ; un clic copie l’identifiant."
+	],
+	"roadmap.i.index.tags": [
+		"Tes packs",
+		"Serveurs"
+	],
+	"roadmap.i.sandbox.title": "Utily Sandbox",
+	"roadmap.i.sandbox.summary": "Tes propres éléments de HUD, trackers et journaux à partir de petits packs JSON.",
+	"roadmap.i.sandbox.points": [
+		"Tes propres **éléments de HUD, trackers, compteurs et journaux** à partir de petits packs JSON, sans écrire de mod.",
+		"**Formules, variables, règles** (touches, lignes de chat, titres, blocs cassés, objets ramassés…), compteurs avec fenêtres de temps, journaux avec export CSV, boutons et une page dédiée.",
+		"Quatre packs d’exemple et un guide ; VS Code suggère chaque champ.",
+		"Désactivée tant que tu ne l’actives pas. Les packs lisent seulement ce que tu vois toi-même, et un serveur peut désactiver la Sandbox."
+	],
+	"roadmap.i.sandbox.tags": [
+		"Sans code"
+	],
+	"roadmap.i.inventory.title": "Inventaire",
+	"roadmap.i.inventory.summary": "Pourquoi tes objets ont changé, et ce qu’il y avait dans tes coffres.",
+	"roadmap.i.inventory.points": [
+		"Utily te dit **pourquoi tes objets ont changé** : ramassés, jetés, fabriqués, pris dans un conteneur, cassés, consommés.",
+		"**Mémoire des conteneurs** : ce qu’il y avait dans les coffres, tonneaux et shulkers que tu as ouverts, par serveur, dimension et position. Uniquement sur ton ordinateur.",
+		"Rien ne peut cliquer sur des objets ni les déplacer : les mods et les packs ne font que lire."
+	],
+	"roadmap.i.inventory.tags": [
+		"Lecture seule"
+	],
+	"roadmap.i.storage.title": "Storage & Sync",
+	"roadmap.i.storage.summary": "Partage tes paramètres entre tes instances du jeu.",
+	"roadmap.i.storage.points": [
+		"Choisis pour chaque domaine si les paramètres s’appliquent seulement à cette instance du jeu, à un **profil Sync** ou partout sur ton ordinateur.",
+		"Les instances ouvertes reprennent les changements des autres en moins d’une seconde. Sauvegardes quotidiennes incluses."
+	],
+	"roadmap.i.changelog.title": "Changelog",
+	"roadmap.i.changelog.summary": "Les nouveautés, directement en jeu.",
+	"roadmap.i.changelog.points": [
+		"Un **changelog** avec une image pour chaque version et une **fenêtre « What's new »** après une mise à jour.",
+		"**Details & history** montre tout sur une version et chaque modification qui y a mené. Les mêmes notes sont sur ce site."
+	],
+	"roadmap.i.api.title": "Pour les développeurs",
+	"roadmap.i.api.summary": "Intègre ton mod à Utily : pages, HUD, objets et plus encore.",
+	"roadmap.i.api.points": [
+		"Des **pages** dans le menu d’Utily, des **options et modèles de page tout prêts**, des **éléments de HUD** dessinés dans le thème du joueur.",
+		"Des **objets** affichés partout, même sans monde, des grilles d’objets, des slots et un sélecteur d’objets.",
+		"**Écrans, notifications, lignes d’infobulle, actions de touche, icônes, marqueurs** dans le monde et **résultats de recherche**.",
+		"**Utily Index**, valeurs et événements de la **Sandbox**, requêtes d’**inventaire** et la mémoire des conteneurs.",
+		"Un mod peut se déclarer **addon Utily** et obtient sa propre section.",
+		"Les erreurs dans le code d’un autre mod sont interceptées : cette partie est désactivée et le reste continue de fonctionner."
+	],
+	"roadmap.i.api.tags": [
+		"API rév. 10"
+	],
+	"roadmap.v.1.1.0.title": "La prochaine mise à jour",
+	"roadmap.g.workshops.title": "Gestionnaire et workshop",
+	"roadmap.i.resource-packs.title": "Packs de ressources",
+	"roadmap.i.resource-packs.summary": "Trouve, installe et active des packs de ressources, comme les mods dans le gestionnaire de mods.",
+	"roadmap.i.resource-packs.intro": "Les packs de ressources ont droit au même traitement que les mods : un gestionnaire pour les packs que tu as et un workshop pour en trouver de nouveaux, dans le menu d’Utily.",
+	"roadmap.i.resource-packs.points": [
+		"Un **gestionnaire** pour tes packs de ressources qui fonctionne comme le gestionnaire de mods : vois ce que tu as, active ou désactive des packs et garde-les à jour.",
+		"Un **workshop** pour chercher et installer de nouveaux packs, avec images, versions et les changements de chaque version.",
+		"Fonctionne avec **Modrinth** et, dès la 1.1.0, **CurseForge**."
+	],
+	"roadmap.i.resource-packs.tags": [
+		"Gestionnaire",
+		"Workshop"
+	],
+	"roadmap.i.worlds.title": "Mondes",
+	"roadmap.i.worlds.summary": "Gère tes mondes et trouves-en de nouveaux, comme les mods dans le gestionnaire de mods.",
+	"roadmap.i.worlds.intro": "Tes mondes ont leur place dans le menu d’Utily : un gestionnaire pour les mondes que tu as et un workshop pour de nouvelles maps et de nouveaux mondes.",
+	"roadmap.i.worlds.points": [
+		"Un **gestionnaire de mondes** dans le style du gestionnaire de mods : tous tes mondes dans une seule liste avec leurs détails.",
+		"Un **workshop de mondes** pour trouver et installer des maps et des mondes créés par d’autres.",
+		"Même look et même prise en main que pour les mods et les packs de ressources."
+	],
+	"roadmap.i.worlds.tags": [
+		"Gestionnaire",
+		"Workshop"
+	],
+	"roadmap.i.curseforge.title": "CurseForge",
+	"roadmap.i.curseforge.summary": "Cherche et installe depuis CurseForge, pas seulement depuis Modrinth.",
+	"roadmap.i.curseforge.intro": "Le gestionnaire et les workshops d’Utily ajoutent CurseForge comme deuxième source, à côté de Modrinth.",
+	"roadmap.i.curseforge.points": [
+		"**Cherche et installe** depuis CurseForge aux mêmes endroits que Modrinth aujourd’hui.",
+		"Modrinth reste : CurseForge vient **en plus**, pas à sa place.",
+		"Pour les mods et pour les nouveaux workshops de packs de ressources et de mondes."
+	],
+	"roadmap.i.curseforge.tags": [
+		"Avec Modrinth"
+	],
+	"roadmap.g.utily-workshop.title": "Utily Workshop",
+	"roadmap.i.utily-workshop.title": "Utily Workshop",
+	"roadmap.i.utily-workshop.summary": "Un workshop propre à Utily pour partager et récupérer des thèmes et des packs Sandbox.",
+	"roadmap.i.utily-workshop.intro": "Ce qui est fait pour Utily a sa propre maison : l’Utily Workshop, pour les thèmes et les packs Sandbox.",
+	"roadmap.i.utily-workshop.points": [
+		"Un **workshop de thèmes** : trouve des thèmes créés par d’autres et utilise-les en un clic, au lieu de faire circuler des fichiers.",
+		"Un **workshop Sandbox** : trouve des packs Sandbox avec des éléments de HUD, des trackers et des journaux.",
+		"Partage tes propres thèmes et packs."
+	],
+	"roadmap.i.utily-workshop.tags": [
+		"Thèmes",
+		"Packs Sandbox"
+	],
+	"roadmap.i.sandbox-ui.title": "Nouvelle interface Sandbox",
+	"roadmap.i.sandbox-ui.summary": "Les pages de la Sandbox ont un nouveau look et une organisation plus claire.",
+	"roadmap.i.sandbox-ui.intro": "L’Utily Sandbox est repensée pour que tes packs, leurs éléments et leurs pages soient plus faciles à trouver et à utiliser.",
+	"roadmap.i.sandbox-ui.points": [
+		"Un **nouveau look** pour les pages de la Sandbox dans le menu d’Utily.",
+		"Une **organisation plus claire** pour tes packs et ce qu’ils apportent.",
+		"Pensée pour le nouvel **Utily Workshop**, la source des packs Sandbox."
+	],
+	"roadmap.i.sandbox-ui.tags": [
+		"Refonte"
+	],
+	"roadmap.g.storage-connection.title": "Stockage et connexion",
+	"roadmap.i.storage-api.title": "API de stockage pour les addons",
+	"roadmap.i.storage-api.summary": "Les addons enregistrent leurs paramètres dans le stockage d’Utily : instance, profil Sync ou partout.",
+	"roadmap.i.storage-api.intro": "Les addons Utily peuvent garder leurs paramètres dans le stockage d’Utily, avec les mêmes niveaux de stockage que les paramètres d’Utily.",
+	"roadmap.i.storage-api.points": [
+		"Les addons choisissent la portée des paramètres : **cette instance du jeu**, un **profil Sync** ou **partout** sur l’ordinateur.",
+		"Les joueurs ont le même choix pour les addons que pour Utily lui-même.",
+		"Fait partie de l’API d’Utily pour les développeurs de mods."
+	],
+	"roadmap.i.storage-api.tags": [
+		"API"
+	],
+	"roadmap.i.sync-themes.title": "Thèmes et textes dans Sync",
+	"roadmap.i.sync-themes.summary": "Les thèmes et les textes modifiés ont les mêmes niveaux de stockage que tous les paramètres.",
+	"roadmap.i.sync-themes.intro": "Tes thèmes et les textes que tu as modifiés passent dans Storage & Sync, comme tous les autres paramètres.",
+	"roadmap.i.sync-themes.points": [
+		"Choisis si les thèmes et les textes s’appliquent à **cette instance**, à un **profil Sync** ou **partout**.",
+		"Les instances ouvertes reprennent les changements, comme pour les autres paramètres."
+	],
+	"roadmap.i.sync-themes.tags": [
+		"Sync"
+	],
+	"roadmap.i.offline-screen.title": "Écran hors ligne",
+	"roadmap.i.offline-screen.summary": "Pas de connexion ? Un écran clair te dit si c’est ton internet ou le service qui est en panne.",
+	"roadmap.i.offline-screen.intro": "Quand le workshop de mods et les autres workshops n’arrivent pas à joindre internet, Utily affiche son propre écran au lieu d’une page vide.",
+	"roadmap.i.offline-screen.points": [
+		"Utily détecte **si c’est ton internet ou le service qui est en panne**, et te le dit.",
+		"Dans le **workshop de mods** et les autres workshops."
+	],
+	"roadmap.i.offline-screen.tags": [
+		"Workshops"
+	],
+	"roadmap.i.modrinth-sandbox.title": "Sandbox de la Modrinth App",
+	"roadmap.i.modrinth-sandbox.summary": "Utily fonctionne entièrement quand la Modrinth App lance le jeu dans sa sandbox.",
+	"roadmap.i.modrinth-sandbox.intro": "La Modrinth App peut lancer Minecraft dans une sandbox qui isole le jeu du reste de ton ordinateur. Utily garde les paramètres qu’il partage entre les instances en dehors du dossier de l’instance ; dans la sandbox, ils ne s’appliquent donc pour l’instant qu’à cette instance, sans te prévenir.",
+	"roadmap.i.modrinth-sandbox.points": [
+		"Utily **détecte** quand le jeu tourne dans la sandbox de la Modrinth App.",
+		"**Global** et **Sync** continuent de fonctionner, ou Utily te dit clairement que les paramètres ne s’appliquent qu’à cette instance.",
+		"Les dossiers et les liens qu’Utily ouvre fonctionnent aussi dans la sandbox."
+	],
+	"roadmap.i.modrinth-sandbox.tags": [
+		"Modrinth App",
+		"Sync"
+	],
+	"roadmap.i.tutorial.title": "Tutoriel au premier lancement",
+	"roadmap.i.tutorial.summary": "La première fois que tu ouvres Utily, une courte visite en jeu te montre l’essentiel.",
+	"roadmap.i.tutorial.intro": "Utily regroupe beaucoup de choses dans un seul menu. Au premier lancement, un tutoriel directement en jeu te montre comment t’y retrouver.",
+	"roadmap.i.tutorial.points": [
+		"Se lance **la première fois** que tu ouvres Utily, directement en jeu.",
+		"Montre **le menu, la recherche** et les pages les plus importantes, étape par étape.",
+		"Passe-le quand tu veux, et relance-le plus tard."
+	],
+	"roadmap.i.tutorial.tags": [
+		"Menu"
+	],
+	"wiki.docs.title": "Wiki et doc de l’API",
+	"wiki.docs.text": "Tout sur l’API d’Utily pour les développeurs de mods : éléments de HUD, pages de menu, thèmes, objets, l’Index, l’inventaire, la Sandbox et plus encore. Révision 10 de l’API (Utily 1.0.0).",
+	"wiki.groups.start": "Démarrer",
+	"wiki.groups.ui": "Interface",
+	"wiki.groups.systems": "Systèmes",
+	"wiki.groups.reference": "Référence",
+	"wiki.groups.other": "Plus"
+}
