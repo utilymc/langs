@@ -74,16 +74,14 @@
 	"dl.allLoaders": "Alle Loader",
 	"dl.allReleases": "Alle Releases",
 	"dl.loader": "Loader",
-	"dl.reset": "Filter zurücksetzen",
 	"dl.none": "Keine Version passt zu diesen Filtern.",
 	"dl.newest": "Neueste",
 	"dl.notes": "Release Notes",
-	"dl.files": "Jars von Utily Shield {version}",
-	"dl.size": "Größe",
 	"dl.copyHash": "Ganzen SHA-256 kopieren",
 	"dl.verify": "Zu jedem Jar gibt es den SHA-256, damit du prüfen kannst, dass dein Download der ist, den wir veröffentlicht haben.",
 	"dl.allOnGithub": "Alle Releases auf GitHub",
-	"dl.showing": "{releases} Version(en), {files} Jar(s)",
 	"meta.shieldDl.title": "Utily Shield herunterladen: alle Versionen | UtilyMC",
-	"meta.shieldDl.desc": "Utily Shield für Minecraft 1.21 bis 26.4 mit Fabric herunterladen: jede Version und jedes Jar, filterbar nach Kanal (stabil, Beta, Alpha), Minecraft-Version und Loader, mit Release Notes und SHA-256."
+	"meta.shieldDl.desc": "Utily Shield für Minecraft 1.21 bis 26.4 mit Fabric herunterladen: jede Version und jedes Jar, filterbar nach Kanal (stabil, Beta, Alpha), Minecraft-Version und Loader, mit Release Notes und SHA-256.",
+	"dl.onGithub": "Release auf GitHub",
+	"dl.close": "Schließen"
 }
