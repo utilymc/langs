@@ -8,6 +8,8 @@
 	"mc.moreShield": "Mehr zu Shield",
 	"mc.shieldNews": "Utily Shield 0.1.0: die erste Alpha",
 	"shield.title": "Spiel, was du willst. Dein Spiel bleibt {safe}.",
+	"shield.banner.alt": "Utily Shield: Spiel, was du willst, dein Spiel bleibt sicher",
+	"shield.banner.tagline": "Spiel, was du willst. Dein Spiel bleibt sicher.",
 	"shield.safe": "sicher",
 	"shield.text": "Utily Shield sichert dein Spiel gegen Angriffe von außen ab, etwa durch bösartige Ressourcenpakete: Was Minecraft daraus liest, läuft in einer Sandbox, abgeschottet von deinem PC. Es läuft im Hintergrund, allein oder mit Utily.",
 	"shield.source": "Quellcode",

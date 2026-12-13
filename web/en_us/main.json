@@ -1,8 +1,6 @@
 {
-	"lang.short": "EN",
 	"nav.home": "Home",
 	"nav.back": "Back to UtilyMC",
-	"nav.github": "GitHub",
 	"skip": "Skip to content",
 	"notfound.title": "Page not found",
 	"notfound.text": "This page doesn't exist (any more).",
@@ -11,6 +9,7 @@
 	"nav.products": "Products",
 	"nav.overview": "Overview",
 	"nav.language": "Language",
+	"nav.breadcrumb": "Breadcrumb",
 	"meta.mc.title": "UtilyMC – mods that make Minecraft easier and safer",
 	"meta.mc.desc": "Client-side Fabric mods by UtilyMC: Utily, one menu for everything in Minecraft, and Utily Shield, which secures your game against attacks from outside such as the Minecraft2Shell font exploit.",
 	"mc.title": "Mods that make Minecraft {easier} and {safer}.",
