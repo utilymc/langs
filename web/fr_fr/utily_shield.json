@@ -83,5 +83,6 @@
 	"meta.shieldDl.title": "Télécharger Utily Shield : toutes les versions | UtilyMC",
 	"meta.shieldDl.desc": "Télécharge Utily Shield pour Minecraft 1.21 à 26.4 avec Fabric : chaque version et chaque jar, filtrés par canal (stable, bêta, alpha), version de Minecraft et loader, avec notes de version et SHA-256.",
 	"dl.onGithub": "Sortie sur GitHub",
-	"dl.close": "Fermer"
+	"dl.close": "Fermer",
+	"dl.viaGithub": "Le fichier est téléchargé directement depuis GitHub (utilymc/releases) : ta demande de téléchargement, comme ton adresse IP, est donc envoyée à GitHub."
 }
