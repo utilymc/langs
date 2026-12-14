@@ -365,5 +365,12 @@
 	"wiki.groups.ui": "Interface",
 	"wiki.groups.systems": "Systems",
 	"wiki.groups.reference": "Reference",
-	"wiki.groups.other": "More"
+	"wiki.groups.other": "More",
+	"udl.title": "Download Utily",
+	"udl.text": "Every version with every jar. Pick your Minecraft version and drop the jar into your mods folder.",
+	"udl.req": "Needs Fabric API and Java 21 or 25. Mod Menu is optional.",
+	"udl.onSite": "Release notes on the website",
+	"udl.allJars": "All jars on GitHub",
+	"meta.utilyDl.title": "Download Utily: every version | UtilyMC",
+	"meta.utilyDl.desc": "Download Utily for Minecraft 1.21.11 to 26.3 with Fabric: every version and jar, filtered by channel (stable, beta, alpha), Minecraft version and loader, with release notes and SHA-256."
 }
